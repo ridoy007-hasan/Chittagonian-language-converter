@@ -1,0 +1,9 @@
+transformers==5.12.1
+torch
+speechrecognition
+gtts
+playsound==1.2.2
+evaluate
+sacrebleu
+datasets
+pandas

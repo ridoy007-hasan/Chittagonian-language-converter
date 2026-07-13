@@ -1,0 +1,23 @@
+# Model files (too large for GitHub)
+chittagong_model/
+*.safetensors
+*.bin
+*.pt
+
+# Audio files
+*.mp3
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment (if any)
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code settings (optional, can keep if you want)
+.vscode/
