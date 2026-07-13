@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Chittagonian to Standard Bangla Translator
 
 A desktop translation application that converts Chittagonian dialect (চাটগাঁইয়া) text and speech into Standard Bangla, built as a university NLP project.
@@ -49,3 +50,4 @@ A desktop translation application that converts Chittagonian dialect (চাট�
 ```
 
 ## Project Structure
+
